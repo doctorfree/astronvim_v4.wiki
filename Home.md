@@ -2,6 +2,11 @@
 
 Welcome to the `AstroNvimV4` wiki!
 
+<div align="center"><p>
+<img src="screenshots/git.png" style="width:1116px;height:582px;">
+</p>
+</div>
+
 ## Keymaps
 
 View Keymaps with `<leader>` (comma is the default leader key in AstroNvimV4)
