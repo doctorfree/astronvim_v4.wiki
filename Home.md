@@ -3,7 +3,7 @@
 Welcome to the `AstroNvimV4` wiki!
 
 <div align="center"><p>
-<img src="screenshots/git.png" style="width:1116px;height:582px;">
+<img src="screenshots/diagnostic.png" style="width:1116px;height:582px;">
 </p>
 </div>
 
@@ -34,6 +34,13 @@ UI/UX and more toggle keymaps (view with `<leader>u`
 
 <div align="center"><p>
 <img src="screenshots/UI.png" style="width:1780px;height:720px;">
+</p>
+</div>
+
+Git keymaps (view with `<leader>g`
+
+<div align="center"><p>
+<img src="screenshots/git.png" style="width:1116px;height:582px;">
 </p>
 </div>
 
